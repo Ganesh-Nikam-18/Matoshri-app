@@ -1,7 +1,7 @@
 app_name = "matoshri"
 app_title = "Matoshri"
 app_publisher = "Ganesh Nikam"
-app_description = "matoshri Driving SChool Management Sysytem"
+app_description = "Driving school management "
 app_email = "nikamg2020@gmail.com"
 app_license = "mit"
 

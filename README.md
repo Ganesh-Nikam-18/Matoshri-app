@@ -1,6 +1,6 @@
 ### Matoshri
 
-matoshri Driving SChool Management Sysytem
+Driving school management 
 
 ### Installation
 

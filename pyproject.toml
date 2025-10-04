@@ -3,7 +3,7 @@ name = "matoshri"
 authors = [
     { name = "Ganesh Nikam", email = "nikamg2020@gmail.com"}
 ]
-description = "matoshri Driving SChool Management Sysytem"
+description = "Driving school management "
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]
